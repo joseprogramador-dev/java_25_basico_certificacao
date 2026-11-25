@@ -1,7 +1,7 @@
 import java.time.*;
 public class OfDataHora {
     void main() {
-     //A
+     //B
       LocalTime lt1= LocalTime.of(15,10);
       LocalTime lt2= LocalTime.of(15,10,30);
       LocalTime lt3= LocalTime.of(15,10,30,500);
